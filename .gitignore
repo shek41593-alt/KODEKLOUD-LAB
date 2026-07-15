@@ -1,0 +1,8 @@
+.ssh/
+.gitconfig
+.bash_history
+.config/
+*.pem
+id_rsa
+id_rsa.pub
+*.log
